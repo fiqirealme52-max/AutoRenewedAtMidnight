@@ -1,7 +1,9 @@
 """A 5 a.m. alarm clock texts like a smug subscription service.
 
 The owner unknowingly renewed the plan at midnight, and the only
-cancellation desk is the alarm itself, which only takes calls standing up.
+cancellation desk is the alarm itself, which only takes calls standing up:
+to cancel the auto-renewed subscription, the owner must get out of bed
+and argue with customer service, which is the alarm clock itself.
 """
 
 from pathlib import Path
